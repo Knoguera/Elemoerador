@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kevin | Portfolio</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Segoe UI", sans-serif;
+        background-color: #0d1117;
+        color: #c9d1d9;
+    }
+
+    header {
+        padding: 20px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #161b22;
+        border-bottom: 1px solid #30363d;
+    }
+
+    header h1 {
+        color: #58a6ff;
+        text-shadow: 0 0 5px #58a6ff, 0 0 15px #58a6ff;
+    }
+
+    nav a {
+        margin-left: 20px;
+        text-decoration: none;
+        color: #c9d1d9;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #58a6ff;
+        text-shadow: 0 0 8px #58a6ff;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 120px 20px;
+    }
+
+    .hero h2 {
+        font-size: 3em;
+        color: #58a6ff;
+        text-shadow: 0 0 10px #58a6ff, 0 0 25px #58a6ff, 0 0 50px #58a6ff;
+        animation: glowPulse 2s infinite alternate;
+    }
+
+    .hero p {
+        color: #8b949e;
+    }
+
+    .btn {
+        margin-top: 25px;
+        padding: 12px 28px;
+        background: transparent;
+        border: 2px solid #58a6ff;
+        color: #58a6ff;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.3s;
+        box-shadow: 0 0 10px #58a6ff;
+    }
+
+    .btn:hover {
+        background-color: #58a6ff;
+        color: #0d1117;
+        box-shadow: 0 0 20px #58a6ff, 0 0 40px #58a6ff;
+        transform: scale(1.05);
+    }
+
+    .section {
+        padding: 60px 40px;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    .section h3 {
+        color: #58a6ff;
+        text-shadow: 0 0 8px #58a6ff;
+        border-bottom: 1px solid #30363d;
+        padding-bottom: 10px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        border-top: 1px solid #30363d;
+        color: #8b949e;
+    }
+
+    /* Glow animation */
+    @keyframes glowPulse {
+        from {
+            text-shadow: 0 0 10px #58a6ff, 0 0 20px #58a6ff;
+        }
+        to {
+            text-shadow: 0 0 20px #58a6ff, 0 0 40px #58a6ff, 0 0 60px #58a6ff;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Kevin</h1>
+    <nav>
+        <a href="#">About</a>
+        <a href="#">Projects</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Kevin</h2>
+    <p>Creating modern digital experiences with style.</p>
+    <button class="btn" onclick="alert('Email: frankey_mendoza99@yahoo.com')">
+        Contact Me
+    </button>
+</section>
+
+<section class="section">
+    <h3>About Me</h3>
+    <p>
+        I'm Kevin, focused on building sleek, high-quality websites with modern design and smooth user experiences.
+    </p>
+</section>
+
+<section class="section">
+    <h3>Projects</h3>
+    <p>Coming soon... 🚀</p>
+</section>
+
+<footer>
+    <p>© 2026 Kevin</p>
+</footer>
+
+</body>
+</html>
